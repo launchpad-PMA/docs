@@ -9,11 +9,11 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 export const AGREEMENT_FILES = [
   {
     pathway: "adbongo",
-    file: path.join(root, "agreements/adbongo-pma-membership-covenant-v1.0-draft.md"),
+    file: path.join(root, "agreements/adbongo-pma-membership-covenant-v1.2-draft.md"),
   },
   {
     pathway: "temple",
-    file: path.join(root, "agreements/temple-of-roots-pma-membership-covenant-v1.0-draft.md"),
+    file: path.join(root, "agreements/temple-of-roots-pma-membership-covenant-v1.2-draft.md"),
   },
 ];
 
@@ -109,7 +109,7 @@ export function seedBenefits(db, config) {
       "temple",
       "patreon",
       "Patreon supporting membership",
-      "Optional. Tiers, prices, and benefits are defined on Patreon. A pledge is not the covenant and is not required.",
+      "Optional Apprentice and Guardian of the Realm ministry tiers. Current prices and benefits are defined on Patreon. A pledge is not required.",
       config.patreonUrlTemple,
     ],
     [
@@ -117,8 +117,8 @@ export function seedBenefits(db, config) {
       "adbongo",
       "patreon",
       "Patreon supporting membership",
-      "Optional. A Patreon page for this pathway is shown here when the Association publishes one. A pledge is not required.",
-      config.patreonUrlAdbongo,
+      "Optional VIP and CEO Shaman commercial tiers. CEO Shaman requires a separate scope of work. Current prices and benefits are defined on Patreon.",
+      config.patreonUrlAdbongo || config.patreonUrlTemple,
     ],
     [
       "hipcamp-all",
